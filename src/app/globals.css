@@ -89,7 +89,7 @@ h3 {
 .Contact-info {
   width: 25%;
 }
-@media screen and (max-width: 991.99px) {
+@media screen and (max-width: 1199.99px) {
   h2 {
     font-size: 32px;
     line-height: 1.25;
@@ -118,18 +118,18 @@ h3 {
     width: 100%;
   }
   .Services {
-    width: 50% !important;
+    width: 50%;
     margin-right: 0;
   }
   .Useful-links {
-    width: 50% !important;
+    width: 50%;
     margin-right: 0;
   }
   .Contact-info {
     width: 100%;
   }
 }
-@media screen and (max-width: 767.99px) {
+@media screen and (max-width: 700.99px) {
   .logo {
     width: 100%;
   }
@@ -141,5 +141,8 @@ h3 {
   }
   .Contact-info {
     width: 100%;
+  }
+  .container {
+    width: 358px;
   }
 }
