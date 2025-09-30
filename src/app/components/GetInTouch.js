@@ -21,7 +21,7 @@ export default function GetInTouch() {
               href="javascript:void(0)"
               className="inline-flex items-center px-5 py-3 rounded-lg font-medium text-blue-600 bg-white hover:bg-blue-50 active:bg-blue-100 duration-150 shadow-md"
             >
-              Book a Professional Plumber
+              Book a Professional
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 className="ml-2 w-5 h-5"
