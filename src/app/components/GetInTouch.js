@@ -1,8 +1,8 @@
 export default function GetInTouch() {
   return (
-    <section className="bg-gradient-to-b">
-      <div className="relative overflow-hidden mx-4 px-4 py-14 rounded-2xl bg-blue-600 md:px-8 md:mx-8">
-        <div className="relative z-10 max-w-2xl mx-auto text-center">
+    <section className="bg-gradient-to-b container mb-120">
+      <div className="relative overflow-hidden px-4 py-14 rounded-2xl bg-blue-600 md:px-8 md:mx-8">
+        <div className="relative z-10 mx-auto text-center">
           {/* Title */}
           <h3 className="font-bold text-2 xl sm:text-3xl lg:text-5xl mt-8 tracking-tight text-white">
             Get In Touch
@@ -10,8 +10,8 @@ export default function GetInTouch() {
 
           {/* Description */}
           <p className="mt-4 text-blue-100 leading-relaxed text-sm sm:text-base lg:text-lg">
-            Contact us now to enquire our plumbing services, whether you have
-            a commercial project that requires support, or a domestic plumbing
+            Contact us now to enquire our plumbing services, whether you have a
+            commercial project that requires support, or a domestic plumbing
             task that needs the attention of a trusted professional.
           </p>
 
